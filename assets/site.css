@@ -1,0 +1,38 @@
+/* Nidavia web: mismos colores que la app (App/Base/Tema.swift). Sin dependencias. */
+:root {
+  --bg: #F3F6F5; --surface: #FFFFFF; --ink: #1C1C1E; --muted: #5F6866; --line: #DDE4E2;
+  --action: #2A7D70; --action-soft: #E3EFED; --radius: 20px; color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0E1312; --surface: #18201E; --ink: #E8EEEC; --muted: #9AA7A4; --line: #2A3431;
+    --action: #6CC4B5; --action-soft: #1E2E2B; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, Roboto, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased; }
+a { color: var(--action); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+.topbar { padding: 18px 0; }
+.mark { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px;
+  color: var(--ink); text-decoration: none; }
+.mark img { border-radius: 9px; }
+main { padding: 12px 0 48px; }
+h1 { font-size: 34px; line-height: 1.15; margin: 12px 0 8px; }
+h2 { font-size: 21px; margin: 32px 0 8px; }
+.updated, .lead { color: var(--muted); }
+.lead { font-size: 20px; }
+.card { background: var(--surface); border-radius: var(--radius); padding: 18px 20px; margin: 20px 0; }
+.hero { text-align: center; padding: 40px 0 8px; }
+.hero img { border-radius: 26px; box-shadow: 0 10px 30px rgba(20, 60, 50, .15); }
+.features { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 28px; }
+.features .card { margin: 0; }
+.features b { display: block; margin-bottom: 4px; }
+table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: var(--radius); overflow: hidden; }
+th, td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); font-size: 15px; }
+th { background: var(--action-soft); }
+tr:last-child td { border-bottom: 0; }
+details { background: var(--surface); border-radius: 16px; padding: 14px 18px; margin: 10px 0; }
+summary { font-weight: 600; cursor: pointer; }
+footer { border-top: 1px solid var(--line); padding: 20px 0 40px; color: var(--muted); font-size: 15px; }
+footer nav { display: flex; gap: 18px; margin-bottom: 6px; }
